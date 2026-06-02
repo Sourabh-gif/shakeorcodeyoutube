@@ -1,0 +1,12 @@
+{
+  "name": "shakeorcode",
+  "version": "1.0.0",
+  "description": "This is my backend project for learn the nodejs to crack the interview",
+  "license": "ISC",
+  "author": "sourabh soni",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
